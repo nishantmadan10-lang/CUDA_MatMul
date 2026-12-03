@@ -1,0 +1,31 @@
+GPU: Tesla T4
+Compute capability: 7.5
+N: 512 | Tile: 16 | Measured repetitions: 2
+Calculating CPU reference outside benchmark timers...
+cuda_basic: warmup correctness PASS
+cuda_basic: all measured trials PASS
+  Mean kernel time: 0.000791248 seconds
+  Mean end-to-end time: 0.00163269 seconds
+cuda_tiled: warmup correctness PASS
+cuda_tiled: all measured trials PASS
+  Mean kernel time: 0.000521312 seconds
+  Mean end-to-end time: 0.00138905 seconds
+Results saved to: /kaggle/working/CUDA_MatMul/20261201T221800961460Z/profiling/profile_only_n512_tile16.csv
+Collecting data...
+Generating '/tmp/nsys-report-5249.qdstrm'
+
+[1/1] [0%                          ] timeline_n512_tile16.nsys-rep
+[1/1] [0%                          ] timeline_n512_tile16.nsys-rep
+[1/1] [=========43%                ] timeline_n512_tile16.nsys-rep
+[1/1] [=============59%            ] timeline_n512_tile16.nsys-rep
+[1/1] [==================75%       ] timeline_n512_tile16.nsys-rep
+[1/1] [==================76%       ] timeline_n512_tile16.nsys-rep
+[1/1] [==================77%       ] timeline_n512_tile16.nsys-rep
+[1/1] [==================78%       ] timeline_n512_tile16.nsys-rep
+[1/1] [===================79%      ] timeline_n512_tile16.nsys-rep
+[1/1] [========================100%] timeline_n512_tile16.nsys-rep
+[1/1] [========================100%] timeline_n512_tile16.nsys-rep
+Generated:
+	/kaggle/working/CUDA_MatMul/20261201T221800961460Z/profiling/timeline_n512_tile16.nsys-rep
+
+Exit code: 0

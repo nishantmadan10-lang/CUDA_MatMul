@@ -1,0 +1,3 @@
+Nsight Compute could not collect hardware counters because Kaggle returned ERR_NVGPUCTRPERM.
+Nsight Systems tracing completed successfully.
+Profiler and sanitizer timings are excluded from the uninstrumented benchmark analysis.

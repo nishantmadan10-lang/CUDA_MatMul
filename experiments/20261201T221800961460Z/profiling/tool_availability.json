@@ -1,0 +1,17 @@
+{
+  "nsys": {
+    "path": "/usr/local/bin/nsys",
+    "version_output": "NVIDIA Nsight Systems version 2025.3.1.0\n",
+    "exit_code": 0
+  },
+  "ncu": {
+    "path": "/usr/local/cuda/bin/ncu",
+    "version_output": "NVIDIA (R) Nsight Compute Command Line Profiler\nCopyright (c) 2018-2025 NVIDIA Corporation\nVersion 2025.3.1.0 (build 36398880) (public-release)\n",
+    "exit_code": 0
+  },
+  "compute-sanitizer": {
+    "path": "/usr/local/cuda/bin/compute-sanitizer",
+    "version_output": "NVIDIA (R) Compute Sanitizer\nCopyright (c) 2020-2025 NVIDIA Corporation\nVersion 2025.3.1.0 (build 36400806) (public-release)\n",
+    "exit_code": 0
+  }
+}

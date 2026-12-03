@@ -1,0 +1,23 @@
+{
+  "n": 1024,
+  "tile_orders": [
+    [
+      8,
+      16,
+      32
+    ],
+    [
+      32,
+      16,
+      8
+    ]
+  ],
+  "measured_repetitions": 10,
+  "warmups_per_implementation": 1,
+  "implementation_order": [
+    "cuda_basic",
+    "cuda_tiled"
+  ],
+  "profiler_enabled": false,
+  "status": "completed"
+}

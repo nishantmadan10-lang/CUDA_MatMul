@@ -1,0 +1,1 @@
+ncu --set basic --kernel-name regex:matmul_tiled --launch-skip 1 --launch-count 1 --export /kaggle/working/CUDA_MatMul/20261201T221800961460Z/profiling/tiled_n512_tile16 /kaggle/working/CUDA_MatMul/20261201T221800961460Z/build/matmul_cuda 512 16 2 /kaggle/working/CUDA_MatMul/20261201T221800961460Z/profiling/ncu_profile_only.csv

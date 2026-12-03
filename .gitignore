@@ -1,0 +1,43 @@
+# Local Python environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Compiled output
+build/
+*.o
+*.obj
+*.exe
+code/matmul
+code/matmul_cuda
+
+# Local environment variables
+.env
+.env.*
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+local_backups/
+# Private assessment documents and personal study notes
+/docs/
+/latex/
+/report/
+/reports/
+/documentation_output/
+CUDA_MatMul_Assessment_Report.pdf
+CUDA_MatMul_Complete_Step_by_Step_Reference.*
+CUDA_MatMul_Report_Overleaf.zip
+
+# Local export archives and heavy profiler intermediates
+*.zip
+*.sqlite
+*.nsys-rep
+*.ncu-rep

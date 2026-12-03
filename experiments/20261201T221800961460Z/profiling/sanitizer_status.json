@@ -1,0 +1,10 @@
+{
+  "memcheck": {
+    "exit_code": 0,
+    "log": "memcheck.log"
+  },
+  "racecheck": {
+    "exit_code": 0,
+    "log": "racecheck.log"
+  }
+}

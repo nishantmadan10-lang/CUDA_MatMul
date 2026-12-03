@@ -1,0 +1,1 @@
+nvcc -O3 -std=c++17 -arch=sm_75 /kaggle/working/CUDA_MatMul/20261201T221800961460Z/code/matmul_cuda.cu -o /kaggle/working/CUDA_MatMul/20261201T221800961460Z/build/matmul_cuda

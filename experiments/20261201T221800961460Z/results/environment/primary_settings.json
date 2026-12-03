@@ -1,0 +1,21 @@
+{
+  "started_utc": "2026-12-01T22:38:53.785789+00:00",
+  "matrix_sizes": [
+    512,
+    1024,
+    2048
+  ],
+  "tile": 16,
+  "measured_repetitions": 10,
+  "warmups_per_implementation": 1,
+  "dtype": "float32",
+  "seed_a": 42,
+  "seed_b": 43,
+  "gpu_device": 0,
+  "implementation_order": [
+    "cuda_basic",
+    "cuda_tiled"
+  ],
+  "status": "completed",
+  "finished_utc": "2026-12-01T22:39:01.057550+00:00"
+}

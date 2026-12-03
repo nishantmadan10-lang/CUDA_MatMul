@@ -1,0 +1,12 @@
+{
+  "n": 1024,
+  "tiles": [
+    8,
+    16,
+    32
+  ],
+  "measured_repetitions": 10,
+  "warmups_per_implementation": 1,
+  "gpu_device": 0,
+  "status": "completed"
+}

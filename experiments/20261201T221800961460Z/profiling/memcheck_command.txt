@@ -1,0 +1,1 @@
+compute-sanitizer --tool memcheck --error-exitcode 99 /kaggle/working/CUDA_MatMul/20261201T221800961460Z/build/matmul_cuda 33 16 1 /kaggle/working/CUDA_MatMul/20261201T221800961460Z/profiling/sanitizer_memcheck_only.csv

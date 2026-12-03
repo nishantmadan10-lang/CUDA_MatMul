@@ -1,0 +1,17 @@
+========= COMPUTE-SANITIZER
+GPU: Tesla T4
+Compute capability: 7.5
+N: 33 | Tile: 16 | Measured repetitions: 1
+Calculating CPU reference outside benchmark timers...
+cuda_basic: warmup correctness PASS
+cuda_basic: all measured trials PASS
+  Mean kernel time: 0.00503174 seconds
+  Mean end-to-end time: 0.0051897 seconds
+cuda_tiled: warmup correctness PASS
+cuda_tiled: all measured trials PASS
+  Mean kernel time: 0.0269425 seconds
+  Mean end-to-end time: 0.0270986 seconds
+Results saved to: /kaggle/working/CUDA_MatMul/20261201T221800961460Z/profiling/sanitizer_racecheck_only.csv
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+
+Exit code: 0

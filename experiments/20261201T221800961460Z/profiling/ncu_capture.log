@@ -1,0 +1,18 @@
+==PROF== Connected to process 442 (/kaggle/working/CUDA_MatMul/20261201T221800961460Z/build/matmul_cuda)
+GPU: Tesla T4
+Compute capability: 7.5
+N: 512 | Tile: 16 | Measured repetitions: 2
+Calculating CPU reference outside benchmark timers...
+cuda_basic: warmup correctness PASS
+==ERROR== ERR_NVGPUCTRPERM - The user does not have permission to access NVIDIA GPU Performance Counters on the target device 0. For instructions on enabling permissions and to get more information see https://developer.nvidia.com/ERR_NVGPUCTRPERM
+cuda_basic: all measured trials PASS
+  Mean kernel time: 0.00108426 seconds
+  Mean end-to-end time: 0.00216958 seconds
+cuda_tiled: warmup correctness PASS
+cuda_tiled: all measured trials PASS
+  Mean kernel time: 0.00113202 seconds
+  Mean end-to-end time: 0.00220196 seconds
+Results saved to: /kaggle/working/CUDA_MatMul/20261201T221800961460Z/profiling/ncu_profile_only.csv
+==PROF== Disconnected from process 442
+
+Exit code: 1

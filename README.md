@@ -6,15 +6,15 @@ The project investigates how explicit block-local input reuse changes kernel exe
 
 ## Recorded results
 
-Primary campaign: square matrices, tile/block dimension 16, one unmeasured warmup and **10 measured repetitions per implementation and size**. Times below are mean � sample standard deviation in milliseconds. Speedup is the basic mean divided by the tiled mean for the same scope.
+Primary campaign: square matrices, tile/block dimension 16, one unmeasured warmup and **10 measured repetitions per implementation and size**. Times below are mean ± sample standard deviation in milliseconds. Speedup is the basic mean divided by the tiled mean for the same scope.
 
 | Matrix dimension N | Basic kernel (ms) | Tiled kernel (ms) | Kernel speedup | End-to-end speedup |
 |---:|---:|---:|---:|---:|
-| 512 | 0.875 � 0.002 | 0.577 � 0.001 | 1.516x | 1.205x |
-| 1024 | 7.450 � 0.046 | 4.720 � 0.002 | 1.578x | 1.391x |
-| 2048 | 39.604 � 14.745 | 18.562 � 0.450 | 2.134x | 1.727x |
+| 512 | 0.875 ± 0.002 | 0.577 ± 0.001 | 1.516× | 1.205× |
+| 1024 | 7.450 ± 0.046 | 4.720 ± 0.002 | 1.578× | 1.391× |
+| 2048 | 39.604 ± 14.745 | 18.562 ± 0.450 | 2.134× | 1.727× |
 
-**Interpretation:** the tiled kernel had a lower mean at all three primary sizes. At N=2048 the basic kernel was highly variable (CV **37.23%**, range **29.232-72.418 ms**), so the 2.134x ratio is a descriptive result from this campaign, not a precise universal speedup. The median-based ratio at that size is approximately 1.844x. No slow trials were removed.
+**Interpretation:** the tiled kernel had a lower mean at all three primary sizes. At N=2048 the basic kernel was highly variable (CV **37.23%**, range **29.232–72.418 ms**), so the 2.134× ratio is a descriptive result from this campaign, not a precise universal speedup. The median-based ratio at that size is approximately 1.844×. No slow trials were removed.
 
 ![Primary kernel time with sample standard deviation](graphs/20261201T221800961460Z/01_primary_kernel_time.png)
 
@@ -100,7 +100,7 @@ Non-finite values fail. All recorded boundary and uninstrumented benchmark check
 
 Allocation, generation, CPU reference, validation and CSV writing are outside these timers. Host vectors use pageable memory. Copy-only GFLOPS and GPU `threads` fields contain zero placeholders; they are not performance measurements of copies or GPU thread counts.
 
-GFLOP/s uses `2*N^3 / (mean_seconds*1e9)`. It is throughput calculated from mean time, not the arithmetic mean of trial GFLOPS. Error bars are **�1 within-run sample SD**, not confidence intervals. The **960 timing rows** describe four scopes for **240 measured multiplications**, not 960 independent kernel launches.
+GFLOP/s uses `2*N^3 / (mean_seconds*1e9)`. It is throughput calculated from mean time, not the arithmetic mean of trial GFLOPS. Error bars are **±1 within-run sample SD**, not confidence intervals. The **960 timing rows** describe four scopes for **240 measured multiplications**, not 960 independent kernel launches.
 
 ## Tile study and variability
 

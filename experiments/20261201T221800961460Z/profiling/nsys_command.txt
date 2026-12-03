@@ -1,0 +1,1 @@
+nsys profile --trace=cuda --sample=none --cpuctxsw=none --output /kaggle/working/CUDA_MatMul/20261201T221800961460Z/profiling/timeline_n512_tile16 /kaggle/working/CUDA_MatMul/20261201T221800961460Z/build/matmul_cuda 512 16 2 /kaggle/working/CUDA_MatMul/20261201T221800961460Z/profiling/profile_only_n512_tile16.csv

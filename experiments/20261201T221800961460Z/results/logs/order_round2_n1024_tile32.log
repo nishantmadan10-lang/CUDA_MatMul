@@ -1,0 +1,15 @@
+GPU: Tesla T4
+Compute capability: 7.5
+N: 1024 | Tile: 32 | Measured repetitions: 10
+Calculating CPU reference outside benchmark timers...
+cuda_basic: warmup correctness PASS
+cuda_basic: all measured trials PASS
+  Mean kernel time: 0.0043789 seconds
+  Mean end-to-end time: 0.00680165 seconds
+cuda_tiled: warmup correctness PASS
+cuda_tiled: all measured trials PASS
+  Mean kernel time: 0.00385603 seconds
+  Mean end-to-end time: 0.00628625 seconds
+Results saved to: /kaggle/working/CUDA_MatMul/20261201T221800961460Z/results/raw/order_check/order_round2_n1024_tile32.csv
+
+Exit code: 0
